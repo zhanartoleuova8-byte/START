@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SMART KID — Учись. Исследуй. Играй.</title>
+<style>
+:root{--ink:#18233f;--muted:#68738d;--purple:#7257e8;--blue:#4d8ff5;--mint:#35b99a;--yellow:#ffca5c;--pink:#f28db5;--bg:#f5f7ff;--card:#fff;--line:#e9ecf7;--shadow:0 12px 35px #28386b12}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);font-family:Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif;color:var(--ink)}button,input{font:inherit}button{cursor:pointer;border:0}.app{max-width:1440px;margin:auto;min-height:100vh}.topbar{height:76px;background:#fff;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;padding:0 34px;position:sticky;top:0;z-index:5}.brand{display:flex;align-items:center;gap:10px;font-weight:900;font-size:21px;letter-spacing:-.7px}.brandmark{width:38px;height:38px;border-radius:13px;background:linear-gradient(135deg,#7658ee,#4b9df4);display:grid;place-items:center;color:#fff;font-size:21px}.topright{display:flex;align-items:center;gap:14px}.pill{background:#f1efff;color:#654de0;padding:9px 13px;border-radius:99px;font-weight:750;font-size:13px}.avatar{width:39px;height:39px;border-radius:50%;background:#ffe6bd;display:grid;place-items:center;font-size:21px}.layout{display:grid;grid-template-columns:238px 1fr;gap:26px;padding:26px 30px}.sidebar{background:#fff;border:1px solid var(--line);border-radius:22px;padding:18px;height:max-content;position:sticky;top:96px}.profile{display:flex;align-items:center;gap:11px;padding:7px 6px 18px;border-bottom:1px solid var(--line);margin-bottom:12px}.profilepic{width:43px;height:43px;border-radius:15px;background:#e9f5ff;display:grid;place-items:center;font-size:24px}.profile strong{display:block;font-size:14px}.profile small{color:var(--muted)}.nav{display:flex;flex-direction:column;gap:5px}.nav button{background:transparent;text-align:left;padding:12px;border-radius:12px;color:#65708a;font-weight:650;display:flex;gap:11px;align-items:center}.nav button.active,.nav button:hover{background:#f1efff;color:#674fe0}.nav .ico{font-size:18px;width:22px;text-align:center}.side-note{margin-top:22px;background:#fff8e8;border-radius:15px;padding:14px;font-size:12px;color:#80632d;line-height:1.5}.main{min-width:0}.welcome{background:linear-gradient(115deg,#6e55e8,#5989ed 70%,#60b9df);color:white;border-radius:24px;padding:27px 30px;display:flex;align-items:center;justify-content:space-between;overflow:hidden;position:relative;box-shadow:var(--shadow)}.welcome:after{content:"✦";position:absolute;font-size:170px;right:210px;top:-65px;color:#ffffff18}.welcome h1{font-size:29px;margin:0 0 8px;letter-spacing:-.8px}.welcome p{margin:0;color:#ecebff;max-width:530px;line-height:1.5}.hero-right{font-size:70px;filter:drop-shadow(0 8px 8px #273b7a30);z-index:1}.hero-actions{display:flex;gap:10px;margin-top:18px}.btn{padding:11px 17px;border-radius:12px;font-weight:750;background:#fff;color:#624bda}.btn.ghost{background:#ffffff22;color:white;border:1px solid #ffffff55}.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:19px 0}.stat,.panel,.card{background:var(--card);border:1px solid var(--line);border-radius:18px;box-shadow:var(--shadow)}.stat{padding:16px;display:flex;gap:12px;align-items:center}.stat-icon{width:42px;height:42px;border-radius:14px;display:grid;place-items:center;font-size:21px;background:#f0edff}.stat strong{display:block;font-size:21px}.stat small{color:var(--muted);font-size:12px}.section-head{display:flex;align-items:end;justify-content:space-between;margin:26px 2px 13px}.section-head h2{font-size:19px;margin:0}.section-head span{font-size:12px;color:var(--muted)}.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.card{overflow:hidden}.art{height:112px;display:grid;place-items:center;font-size:52px;position:relative}.art.purple{background:linear-gradient(135deg,#e9e2ff,#d9d2ff)}.art.blue{background:linear-gradient(135deg,#dff2ff,#c9e6ff)}.art.orange{background:linear-gradient(135deg,#fff0d2,#ffdfaa)}.art.green{background:linear-gradient(135deg,#d9f7eb,#b8eddb)}.art.pink{background:linear-gradient(135deg,#ffe3ef,#ffd0e3)}.art.dark{background:linear-gradient(135deg,#dce4ff,#c4d2ff)}.cardbody{padding:14px}.tag{font-size:10px;text-transform:uppercase;letter-spacing:.7px;color:#755ce4;font-weight:850}.card h3{font-size:15px;margin:6px 0}.card p{font-size:12px;line-height:1.5;color:var(--muted);margin:0 0 12px}.cardfoot{display:flex;justify-content:space-between;align-items:center;font-size:11px;color:var(--muted)}.mini-btn{background:#f0edff;color:#644cdd;border-radius:10px;padding:8px 11px;font-size:12px;font-weight:750}.progress{height:7px;background:#edf0f8;border-radius:20px;overflow:hidden;margin:9px 0}.progress i{display:block;height:100%;background:linear-gradient(90deg,#7659e9,#52a0f3);border-radius:20px}.columns{display:grid;grid-template-columns:1.35fr 1fr;gap:15px}.panel{padding:18px}.panel h3{font-size:15px;margin:0 0 14px}.mission{display:flex;gap:12px;align-items:center;padding:11px 0;border-bottom:1px solid var(--line)}.mission:last-child{border:0}.mission-icon{width:42px;height:42px;border-radius:13px;background:#f4f1ff;display:grid;place-items:center;font-size:21px}.mission strong{font-size:13px;display:block}.mission small{font-size:11px;color:var(--muted)}.mission .mini-btn{margin-left:auto;white-space:nowrap}.mentor{background:linear-gradient(135deg,#fff5dc,#fffaf0);border:1px solid #f8e8c1;border-radius:18px;padding:17px;display:flex;gap:12px}.mentor .bot{font-size:35px}.mentor p{font-size:12px;line-height:1.5;color:#76613a;margin:6px 0 10px}.mentor strong{font-size:14px}.page{display:none}.page.active{display:block}.page-title{font-size:26px;margin:4px 0 7px}.sub{color:var(--muted);margin:0 0 20px;font-size:14px}.interest-list{display:flex;flex-wrap:wrap;gap:9px;margin:15px 0}.interest{padding:10px 14px;border:1px solid var(--line);background:#fff;border-radius:99px;color:#5e6880;font-size:13px}.interest.selected{background:#f0edff;border-color:#bcb0ff;color:#6048d9;font-weight:750}.taskbox{background:#fff;border:1px solid var(--line);border-radius:20px;padding:22px;max-width:720px;box-shadow:var(--shadow)}.question{font-size:20px;font-weight:800;margin:12px 0}.answers{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin:18px 0}.answer{padding:14px;border:1px solid var(--line);background:#fafbff;border-radius:12px;text-align:left;font-weight:700;color:var(--ink)}.answer:hover{border-color:#8d7af0;background:#f4f1ff}.feedback{padding:12px;border-radius:12px;margin-top:12px;display:none;font-size:13px}.feedback.good{display:block;background:#e8f8f1;color:#187a58}.feedback.bad{display:block;background:#fff1e9;color:#a85a28}.summarybox{background:linear-gradient(135deg,#f1edff,#eaf5ff);padding:22px;border-radius:20px;margin-top:16px}.summarybox h3{margin:0 0 10px}.summarybox li{margin:8px 0;color:#4e5b77;font-size:13px}.field{padding:11px;border:1px solid var(--line);border-radius:10px;width:100%;margin:6px 0 12px}.footer{padding:22px;text-align:center;color:#9aa2b6;font-size:11px}.toast{position:fixed;bottom:22px;right:22px;background:#1e2946;color:white;padding:13px 18px;border-radius:13px;box-shadow:var(--shadow);display:none;z-index:10}.empty{padding:35px;text-align:center;color:var(--muted)}
+@media(max-width:900px){.layout{grid-template-columns:1fr;padding:15px}.sidebar{position:static;padding:10px}.profile,.side-note{display:none}.nav{flex-direction:row;overflow:auto}.nav button{white-space:nowrap;padding:10px}.topbar{padding:0 16px}.stats{grid-template-columns:repeat(2,1fr)}.grid3{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:560px){.welcome{padding:22px}.welcome h1{font-size:23px}.hero-right{font-size:48px}.hero-right{display:none}.stats{gap:8px}.stat{padding:11px}.grid3,.columns{grid-template-columns:1fr}.layout{gap:12px}.topbar{height:64px}.pill{font-size:11px}.answers{grid-template-columns:1fr}.section-head{margin-top:20px}}
+</style>
+</head>
+<body>
+<div class="app">
+<header class="topbar">
+ <div class="brand"><div class="brandmark">✦</div> SMART KID</div>
+ <div class="topright"><span class="pill">⭐ <b id="topPoints">250</b> баллов</span><span class="avatar">🧑‍🚀</span></div>
+</header>
+<div class="layout">
+ <aside class="sidebar">
+  <div class="profile"><div class="profilepic">🧑‍🚀</div><div><strong id="childName">Артём</strong><small><span id="ageLabel">10 лет</span> · Исследователь</small></div></div>
+  <nav class="nav">
+   <button class="active" data-page="home"><span class="ico">🏠</span>Главная</button>
+   <button data-page="logic"><span class="ico">🧩</span>Тренажёр мозга</button>
+   <button data-page="discover"><span class="ico">🌍</span>Мир интересов</button>
+   <button data-page="school"><span class="ico">📚</span>Школьный помощник</button>
+   <button data-page="adventures"><span class="ico">🗺️</span>Приключения</button>
+   <button data-page="progress"><span class="ico">🏆</span>Достижения</button>
+   <button data-page="parent"><span class="ico">👨‍👩‍👧</span>Родителям</button>
+  </nav>
+  <div class="side-note">💡 <b>Совет дня</b><br>Каждое маленькое открытие приближает тебя к большой цели. Не бойся задавать вопросы!</div>
+ </aside>
+ <main class="main">
+  <section class="page active" id="home">
+   <div class="welcome">
+    <div><h1>Привет, <span id="helloName">Артём</span>! 👋</h1><p>Сегодня отличный день, чтобы узнать что-то новое. Твоё следующее открытие уже ждёт!</p><div class="hero-actions"><button class="btn" onclick="startMission()">Начать приключение →</button><button class="btn ghost" onclick="showPage('discover')">Найти интересное</button></div></div>
+    <div class="hero-right">🚀</div>
+   </div>
+   <div class="stats">
+    <div class="stat"><div class="stat-icon">⭐</div><div><strong id="points">250</strong><small>Мои баллы</small></div></div>
+    <div class="stat"><div class="stat-icon">🔥</div><div><strong>3 дня</strong><small>Серия занятий</small></div></div>
+    <div class="stat"><div class="stat-icon">🧠</div><div><strong>Уровень 4</strong><small>Мыслитель</small></div></div>
+    <div class="stat"><div class="stat-icon">🏅</div><div><strong id="badges">6</strong><small>Мои награды</small></div></div>
+   </div>
+   <div class="section-head"><h2>Выбери своё открытие</h2><span>Подобрано по твоим интересам</span></div>
+   <div class="grid3">
+    <article class="card"><div class="art purple">🪐</div><div class="cardbody"><span class="tag">Космос · 10 минут</span><h3>Тайны далёких планет</h3><p>Узнай, почему Сатурн носит удивительные кольца.</p><div class="cardfoot"><span>▶ Видео + викторина</span><button class="mini-btn" onclick="openContent('Тайны далёких планет')">Открыть</button></div></div></article>
+    <article class="card"><div class="art orange">🧩</div><div class="cardbody"><span class="tag">Логика · 5 минут</span><h3>Загадка детектива</h3><p>Найди закономерность и раскрой секретный код.</p><div class="cardfoot"><span>✦ 30 баллов</span><button class="mini-btn" onclick="showPage('logic')">Играть</button></div></div></article>
+    <article class="card"><div class="art blue">⚽</div><div class="cardbody"><span class="tag">Математика · 8 минут</span><h3>Математика чемпионов</h3><p>Посчитай очки команды и стань футбольным аналитиком.</p><div class="cardfoot"><span>📚 Практика</span><button class="mini-btn" onclick="showPage('school')">Начать</button></div></div></article>
+   </div>
+   <div class="section-head"><h2>Твои цели на сегодня</h2><span>2 из 3 выполнено</span></div>
+   <div class="columns">
+    <div class="panel"><h3>🎯 План на сегодня</h3>
+     <div class="mission"><div class="mission-icon">🧠</div><div><strong>Решить 5 задач на логику</strong><small>3 из 5 выполнено</small></div><button class="mini-btn" onclick="showPage('logic')">Продолжить</button></div>
+     <div class="mission"><div class="mission-icon">📖</div><div><strong>Узнать один новый факт</strong><small>Выполнено ✓</small></div><button class="mini-btn" onclick="openContent('Новый факт дня')">Смотреть</button></div>
+     <div class="mission"><div class="mission-icon">🚀</div><div><strong>Пройти этап космического тура</strong><small>Выполнено ✓</small></div><button class="mini-btn" onclick="showPage('adventures')">К карте</button></div>
+    </div>
+    <div class="mentor"><div class="bot">🤖</div><div><strong>Твой наставник Макс</strong><p>Я заметил, что тебе нравятся космос и задачи с числами. Давай объединим их: попробуй рассчитать расстояние до Марса в нашей новой миссии!</p><button class="mini-btn" onclick="showPage('adventures')">Посмотреть миссию</button></div></div>
+   </div>
+  </section>
+
+  <section class="page" id="logic">
+   <h1 class="page-title">Тренажёр мозга 🧩</h1><p class="sub">Тренируй логику, внимание и умение находить решения.</p>
+   <div class="taskbox"><span class="tag">Задание дня · Последовательности</span><div class="question">Какое число должно быть следующим?</div><div style="font-size:26px;font-weight:900;letter-spacing:8px;color:#6b55df">2 · 4 · 8 · 16 · ?</div><div class="answers"><button class="answer" onclick="checkAnswer(this,false)">20</button><button class="answer" onclick="checkAnswer(this,true)">32</button><button class="answer" onclick="checkAnswer(this,false)">24</button><button class="answer" onclick="checkAnswer(this,false)">30</button></div><div id="logicFeedback" class="feedback"></div><p style="font-size:12px;color:var(--muted)">Подсказка: каждое следующее число получается умножением предыдущего на 2.</p></div>
+   <div class="summarybox"><h3>🧠 Зачем это нужно?</h3><p style="font-size:13px;color:#53617e">Такие задания помогают замечать закономерности, анализировать информацию и находить решения. Начни с простого и постепенно повышай уровень.</p></div>
+  </section>
+
+  <section class="page" id="discover">
+   <h1 class="page-title">Мир интересов 🌍</h1><p class="sub">Выбирай темы, которые тебе нравятся. Мы будем подбирать новые открытия.</p>
+   <div class="panel"><h3>Что тебе интересно?</h3><div class="interest-list" id="interests">
+    <button class="interest selected" onclick="toggleInterest(this)">🚀 Космос</button><button class="interest selected" onclick="toggleInterest(this)">⚽ Спорт</button><button class="interest" onclick="toggleInterest(this)">🤖 Роботы</button><button class="interest" onclick="toggleInterest(this)">🎨 Рисование</button><button class="interest" onclick="toggleInterest(this)">🐾 Животные</button><button class="interest" onclick="toggleInterest(this)">🎮 Игры</button><button class="interest" onclick="toggleInterest(this)">🌋 Природа</button><button class="interest" onclick="toggleInterest(this)">🎵 Музыка</button><button class="interest" onclick="toggleInterest(this)">🏛️ История</button><button class="interest" onclick="toggleInterest(this)">💡 Изобретения</button>
+   </div><button class="mini-btn" onclick="saveInterests()">Сохранить интересы</button></div>
+   <div class="section-head"><h2>Подборка для тебя</h2><span>Безопасные учебные материалы · демо</span></div>
+   <div class="grid3">
+    <article class="card"><div class="art blue">🌌</div><div class="cardbody"><span class="tag">Наука · Космос</span><h3>Как рождаются звёзды?</h3><p>Познакомься с удивительным жизненным циклом звёзд.</p><div class="cardfoot"><span>📘 6 минут</span><button class="mini-btn" onclick="openContent('Как рождаются звёзды?')">Изучить</button></div></div></article>
+    <article class="card"><div class="art green">🦾</div><div class="cardbody"><span class="tag">Технологии</span><h3>Как думает робот?</h3><p>Узнай, что такое алгоритм и как роботы выполняют команды.</p><div class="cardfoot"><span>🎬 8 минут</span><button class="mini-btn" onclick="openContent('Как думает робот?')">Изучить</button></div></div></article>
+    <article class="card"><div class="art pink">🌿</div><div class="cardbody"><span class="tag">Окружающий мир</span><h3>Секреты природы</h3><p>Почему растения тянутся к свету и как устроена экосистема?</p><div class="cardfoot"><span>📗 5 минут</span><button class="mini-btn" onclick="openContent('Секреты природы')">Изучить</button></div></div></article>
+   </div>
+  </section>
+
+  <section class="page" id="school">
+   <h1 class="page-title">Школьный помощник 📚</h1><p class="sub">Разбирайся в школьных темах шаг за шагом — не просто списывай ответы.</p>
+   <div class="taskbox"><span class="tag">Математика · Пример</span><div class="question">Футбольная команда забила 3 гола в первом матче и 2 во втором. Сколько всего голов забила команда?</div><div class="answers"><button class="answer" onclick="schoolAnswer(this,false)">4 гола</button><button class="answer" onclick="schoolAnswer(this,true)">5 голов</button><button class="answer" onclick="schoolAnswer(this,false)">6 голов</button><button class="answer" onclick="schoolAnswer(this,false)">7 голов</button></div><div id="schoolFeedback" class="feedback"></div><div style="margin-top:20px"><label style="font-size:13px;font-weight:750">Напиши тему, которую хочешь разобрать</label><input class="field" id="topicInput" placeholder="Например: дроби, круговорот воды, части речи..."><button class="mini-btn" onclick="explainTopic()">Попросить объяснение</button><div id="topicResult" class="feedback"></div></div></div>
+  </section>
+
+  <section class="page" id="adventures">
+   <h1 class="page-title">Карта приключений 🗺️</h1><p class="sub">Проходи этапы, выполняй задания и открывай новые миры.</p>
+   <div class="grid3">
+    <article class="card"><div class="art purple">🪐</div><div class="cardbody"><span class="tag">Тур · 4 этапа</span><h3>Покоритель космоса</h3><p>Планеты, звёзды, расстояния и космические загадки.</p><div class="progress"><i style="width:50%"></i></div><div class="cardfoot"><span>2 из 4 этапов</span><button class="mini-btn" onclick="completeTour('Покоритель космоса')">Продолжить</button></div></div></article>
+    <article class="card"><div class="art orange">🔎</div><div class="cardbody"><span class="tag">Тур · 5 этапов</span><h3>Детектив логики</h3><p>Раскрывай тайны с помощью наблюдательности и логики.</p><div class="progress"><i style="width:20%"></i></div><div class="cardfoot"><span>1 из 5 этапов</span><button class="mini-btn" onclick="completeTour('Детектив логики')">Продолжить</button></div></div></article>
+    <article class="card"><div class="art green">🌱</div><div class="cardbody"><span class="tag">Тур · 4 этапа</span><h3>Юный учёный</h3><p>Проверяй гипотезы, изучай природу и проводи опыты.</p><div class="progress"><i style="width:0%"></i></div><div class="cardfoot"><span>Ещё не начат</span><button class="mini-btn" onclick="completeTour('Юный учёный')">Начать</button></div></div></article>
+   </div>
+  </section>
+
+  <section class="page" id="progress">
+   <h1 class="page-title">Мои достижения 🏆</h1><p class="sub">Здесь собраны твои открытия, старания и маленькие победы.</p>
+   <div class="stats"><div class="stat"><div class="stat-icon">⭐</div><div><strong id="progressPoints">250</strong><small>Всего баллов</small></div></div><div class="stat"><div class="stat-icon">🏅</div><div><strong id="progressBadges">6</strong><small>Наград</small></div></div></div>
+   <div class="grid3"><article class="card"><div class="art orange">🌟</div><div class="cardbody"><h3>Первое открытие</h3><p>За первое завершённое занятие.</p><span class="tag">Получено</span></div></article><article class="card"><div class="art blue">🧠</div><div class="cardbody"><h3>Мастер логики</h3><p>За решение логических задач.</p><span class="tag">Получено</span></div></article><article class="card"><div class="art green">🚀</div><div class="cardbody"><h3>Космический исследователь</h3><p>За путешествие по миру космоса.</p><span class="tag">В процессе</span></div></article></div>
+   <div class="summarybox"><h3>📈 Твой прогресс</h3><p style="font-size:13px;color:#53617e">Ты уже начал развивать логику, изучаешь космос и тренируешь математические навыки. Продолжай в своём темпе!</p></div>
+  </section>
+
+  <section class="page" id="parent">
+   <h1 class="page-title">Кабинет родителя 👨‍👩‍👧</h1><p class="sub">Понятная картина занятий и развития ребёнка.</p>
+   <div class="stats"><div class="stat"><div class="stat-icon">⏱️</div><div><strong>35 мин</strong><small>Занятия сегодня</small></div></div><div class="stat"><div class="stat-icon">📘</div><div><strong>4 темы</strong><small>Изучено сегодня</small></div></div><div class="stat"><div class="stat-icon">🎯</div><div><strong>85%</strong><small>Заданий выполнено</small></div></div><div class="stat"><div class="stat-icon">🌱</div><div><strong>Растёт</strong><small>Динамика активности</small></div></div></div>
+   <div class="panel"><h3>Итог за последнее занятие</h3><p style="font-size:13px;color:var(--muted)">Ребёнок решал задачи на последовательности, изучал тему космоса и выполнял математические упражнения.</p><ul style="font-size:13px;line-height:1.9;color:#53617e"><li>Сильная сторона: поиск числовых закономерностей.</li><li>Интерес: космос и спортивная статистика.</li><li>Рекомендация: закрепить умножение и деление в задачах.</li></ul></div>
+   <div class="panel" style="margin-top:14px"><h3>Настройки демонстрационного профиля</h3><label style="font-size:13px;font-weight:700">Имя ребёнка</label><input id="nameInput" class="field" value="Артём"><label style="font-size:13px;font-weight:700">Возраст</label><select id="ageInput" class="field"><option value="5–7 лет">5–7 лет</option><option value="8–11 лет" selected>8–11 лет</option><option value="12–15 лет">12–15 лет</option></select><button class="mini-btn" onclick="saveProfile()">Сохранить профиль</button></div>
+  </section>
+  <div class="footer">SMART KID · Демонстрационный интерактивный прототип · Учись. Исследуй. Играй.</div>
+ </main>
+</div>
+</div>
+<div class="toast" id="toast"></div>
+<script>
+let points=250,badges=6,child='Артём',age='10 лет';
+function showPage(id){document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));document.getElementById(id).classList.add('active');document.querySelectorAll('.nav button').forEach(b=>b.classList.toggle('active',b.dataset.page===id));window.scrollTo({top:0,behavior:'smooth'})}
+document.querySelectorAll('.nav button').forEach(b=>b.addEventListener('click',()=>showPage(b.dataset.page)));
+function toast(msg){let t=document.getElementById('toast');t.textContent=msg;t.style.display='block';setTimeout(()=>t.style.display='none',2600)}
+function addPoints(n){points+=n;document.getElementById('points').textContent=points;document.getElementById('topPoints').textContent=points;document.getElementById('progressPoints').textContent=points}
+function startMission(){showPage('adventures');toast('Твоё приключение начинается! 🚀')}
+function checkAnswer(btn,ok){let f=document.getElementById('logicFeedback');if(ok){f.className='feedback good';f.textContent='Верно! Каждое число умножается на 2. Отличная работа! +20 баллов ⭐';addPoints(20);btn.style.borderColor='#35b99a'}else{f.className='feedback bad';f.textContent='Попробуй ещё раз. Посмотри, во сколько раз увеличивается каждое число.'}}
+function schoolAnswer(btn,ok){let f=document.getElementById('schoolFeedback');if(ok){f.className='feedback good';f.textContent='Правильно! 3 + 2 = 5. Ты отлично справился! +10 баллов ⭐';addPoints(10)}else{f.className='feedback bad';f.textContent='Подумай ещё: сложи голы из первого и второго матча.'}}
+function toggleInterest(btn){btn.classList.toggle('selected')}
+function saveInterests(){toast('Интересы сохранены! Подборка будет обновлена. ✨')}
+function openContent(title){toast('Открыт материал: '+title+' · демо-режим');addPoints(5)}
+function completeTour(title){addPoints(15);toast('Этап тура «'+title+'» отмечен как пройденный! +15 баллов')}
+function explainTopic(){let v=document.getElementById('topicInput').value.trim(),r=document.getElementById('topicResult');if(!v){r.className='feedback bad';r.textContent='Сначала напиши тему, которую хочешь понять.';return}r.className='feedback good';r.textContent='Давай разберём тему «'+v+'» по шагам. Сначала выясним, что ты уже знаешь, затем рассмотрим простой пример и решим похожее задание. В демонстрационной версии AI-ответ заменён примером сценария.'}
+function saveProfile(){let n=document.getElementById('nameInput').value.trim();if(n){child=n;document.getElementById('childName').textContent=n;document.getElementById('helloName').textContent=n}let a=document.getElementById('ageInput').value;document.getElementById('ageLabel').textContent=a;toast('Профиль обновлён')}
+</script>
+</body>
+</html>
